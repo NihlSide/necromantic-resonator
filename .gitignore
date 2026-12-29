@@ -1,0 +1,16 @@
+# Generated audio
+*.wav
+*.WAV
+out/
+demo/
+
+# Trace exports and generated images
+*_mask.pgm
+*_skeleton.pgm
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
